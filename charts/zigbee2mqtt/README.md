@@ -1,6 +1,6 @@
 # zigbee2mqtt
 
-![Version: 2.14.3](https://img.shields.io/badge/Version-2.14.3-informational?style=flat-square) ![AppVersion: 2.14.3](https://img.shields.io/badge/AppVersion-2.14.3-informational?style=flat-square)
+![Version: 2.14.4](https://img.shields.io/badge/Version-2.14.4-informational?style=flat-square) ![AppVersion: 2.14.4](https://img.shields.io/badge/AppVersion-2.14.4-informational?style=flat-square)
 
 Bridges events and allows you to control your Zigbee devices via MQTT
 
@@ -8,7 +8,7 @@ Bridges events and allows you to control your Zigbee devices via MQTT
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Koen Kanters |  |  |
 
@@ -123,4 +123,3 @@ Kubernetes: `>=1.26.0-0`
 | zigbee2mqtt.serial.port | string | `"/dev/ttyACM0"` | Required: location of the adapter (e.g. CC2531). USB adapters - use format "port: /dev/ttyACM0" To autodetect the USB port, set 'port: null'. Ethernet adapters - use format "port: tcp://192.168.1.12:6638" |
 | zigbee2mqtt.serial.rtscts | bool | `false` | Optional: RTS / CTS Hardware Flow Control for serial port (default: false) |
 | zigbee2mqtt.timezone | string | `"UTC"` |  |
-
