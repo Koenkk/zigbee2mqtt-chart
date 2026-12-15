@@ -29,5 +29,6 @@ jobs:
         with:
           skip_existing: true
           config: .github/cr.yaml
+          oci_registry_url: oci://ghcr.io/${{ github.repository_owner }}/charts
         env:
           CR_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
